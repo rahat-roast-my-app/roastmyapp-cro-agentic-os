@@ -1,0 +1,11 @@
+# Monitor log: RMA-FA2-01
+
+| Date | Split (control / b) | Event volumes | Guardrails | Outside events (contamination) | Action |
+|---|---|---|---|---|---|
+| 2027-01-12 | 50.3 / 49.7 | paywall_open 1,380 a day, as planned; trial_start in both arms | not read yet | none | none |
+| 2027-01-19 | 50.1 / 49.9 | steady | refunds 2.0% / 2.2% | none | none |
+| 2027-01-26 | 50.0 / 50.0 | steady | refunds 2.1% / 2.3% | a podcast mention on 2027-01-24, both arms up the same | noted, not contamination (equal) |
+| 2027-02-08 | 50.1 / 49.9 | steady | inside stop lines | none | read as planned |
+
+Alerts set on: refund rate over 3.5% in either arm, split past 49/51, `trial_start` volume down 30% day on day; told:
+Sam.
