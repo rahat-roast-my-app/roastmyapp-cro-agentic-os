@@ -44,8 +44,8 @@ Test IDs carry the area: RMA-FA2-01 is the first onboarding test. IDs never chan
 
 ## The four gates
 
-An agent drafts; a person decides: the plan before building, a test going live (<App>'s written yes), a test's outcome,
-and the roadmap order. Everything else an agent may do and open as a pull request.
+The human in the loop makes the final call. An agent drafts; a person decides the plan before building, a test going live and
+how it is deployed (<App>'s written yes), a test's outcome and what ships, and the roadmap order. Everything else an agent may do and open as a pull request.
 
 ## The four outcomes
 
