@@ -1,0 +1,19 @@
+{
+  "_note": "Made-up numbers for a fictional app, to show the input. A client's real inputs live in their repo.",
+  "horizon_days": 180,
+  "store_fee": 0.15,
+  "refund_rate": 0.0,
+  "draws": 20000,
+  "control": "control",
+  "products": {
+    "yearly":   {"price": 39.99, "period_days": 365},
+    "weekly":   {"price": 6.99, "period_days": 7, "first_renewal": [60, 120], "later_retention": [0.72, 0.85]},
+    "lifetime": {"price": 99.0, "period_days": null}
+  },
+  "arms": {
+    "control": {"installs": 2000, "trials": 60, "trial_product": "yearly",
+                "trial_to_paid": {"paid": 12, "ended": 55}, "direct": {"yearly": 20, "weekly": 15}},
+    "variant": {"installs": 2000, "trials": 130, "trial_product": "yearly",
+                "trial_to_paid": {"mean": 0.18, "low80": 0.14, "high80": 0.22}, "direct": {"weekly": 6, "lifetime": 2}}
+  }
+}

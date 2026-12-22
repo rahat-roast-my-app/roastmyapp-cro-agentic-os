@@ -2,13 +2,14 @@
 """Builds 05-learnings/experiments.csv from the header of every 04-experiments/*/readout.md.
 
 Run it after each readout: python3 scripts/index.py. Plain Python, no dependencies.
+Another folder with the same stages (the worked example): python3 scripts/index.py reference/examples/example-campsites
 Rows already in the CSV with no readout folder (the team's tests from before) are kept.
 Exit 1 if a header field is missing or a value is outside its list.
 """
 import csv, re, sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 OUT = ROOT / '05-learnings' / 'experiments.csv'
 FIELDS = ['id', 'name', 'focus_area', 'funnel_stage', 'type', 'bet', 'idea_source', 'start', 'end', 'outcome',
           'primary_metric', 'primary_result', 'decision', 'called_by', 'learning', 'readout']

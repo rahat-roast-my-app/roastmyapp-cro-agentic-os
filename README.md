@@ -9,9 +9,23 @@ it, share it.
 
 ## Start
 
+For mobile app teams with a subscription app who run their own onboarding and paywall tests.
+
 1. Click **Use this template** on GitHub (or fork it), and open your copy in your agent.
-2. Your agent reads `AGENTS.md` first, then `engagement.md`, then the `CONTEXT.md` of the stage it works in.
-3. Read the made-up example test in `reference/examples/RMA-FA2-01-paywall-headline-by-goal/` to see every file filled.
+2. Follow `QUICKSTART.md`: connect your tools, then three prompts take you from an empty repo to your first test plan.
+3. See it done once: `reference/examples/example-campsites/` is a made-up RV & camping app taken through all five
+   stages, with a winning test, a losing one and practice data.
+
+## What's inside
+
+| | |
+|---|---|
+| The five stages | one folder each, with a `CONTEXT.md`: what goes in, what comes out, how to check it, where a person says yes |
+| 7 skills | `.claude/skills/`: plan a test, QA it, read it out, run the loop; mine reviews, scrape App Store reviews, pick a survey |
+| Benchmarks | `reference/benchmarks.md`: key numbers from RevenueCat, Adapty and FunnelFox reports, each with its report and page |
+| Checklists | `reference/checklists/`: onboarding pillars, 17 paywall mistakes, the 11 focus areas, launch and readout |
+| Guides | `reference/guides/` and `prototype/`: the audit kickoff, experiment readouts, the analytics tracking plan |
+| Tool setup | `reference/setup/`: Superwall, RevenueCat, Adapty, PostHog, Mixpanel, Amplitude |
 
 ## The stages
 
@@ -23,12 +37,18 @@ it, share it.
 | `04-experiments/` | Build and launch | One folder per test, copied from `_template/` |
 | `05-learnings/` | Compound wins | `experiments.csv` (built by `python3 scripts/index.py`), `learnings.md` |
 
-Each `CONTEXT.md` says what goes in, what comes out, how to check it, and where a person says yes. Some name a skill
-that does the work; those are Roastmyapp skills our clients get with their repo. Without them, follow the In, Out and
-Check lines: they are enough to do the work by hand or with your own agent.
+Each `CONTEXT.md` names the skill that does the work. The 7 in `.claude/skills/` come with this repo; the others are
+in Roastmyapp's full skill set. Without a skill, follow the In, Out and Check lines: they are enough to do the work by
+hand or with your own agent.
 
 The method in one page: `reference/method.md`. The words: `reference/glossary.md`.
 
-## Want it run with you
+## Updates and help
 
-Roastmyapp audits, runs and reviews this work for subscription apps: https://www.roastmyapp.co
+- Questions and ideas: GitHub Issues and Discussions. Pull requests for fixes are welcome.
+- New versions are tagged releases; `CHANGELOG.md` says what changed.
+
+---
+
+Want a second pair of eyes on your onboarding & paywall? Roastmyapp audits, runs and reviews this work for subscription
+apps: https://www.roastmyapp.co · New tests, teardowns and updates to this repo: https://roastmyapp.substack.com
