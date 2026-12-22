@@ -1,6 +1,6 @@
 # Metrics pyramid: Example Screen Time
 
-Made up (see `../README.md`).
+Sample data (see `../README.md`).
 
 ```text
 12-month revenue

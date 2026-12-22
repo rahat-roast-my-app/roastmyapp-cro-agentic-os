@@ -1,6 +1,6 @@
 # Engagement: Example Screen Time
 
-Made up (see `README.md`). Agents read this before anything else and work only on the stages in scope.
+Sample data (see `README.md`). Agents read this before anything else and work only on the stages in scope.
 
 | | |
 |---|---|

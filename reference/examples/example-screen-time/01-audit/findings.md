@@ -1,6 +1,6 @@
 # Findings: Example Screen Time, December 2026
 
-Made up (see `../README.md`). Ranked by revenue impact. The fixes are rows in `../03-roadmap/roadmap.csv`.
+Sample data (see `../README.md`). Ranked by revenue impact. The fixes are rows in `../03-roadmap/roadmap.csv`.
 
 | # | Finding | Where | Evidence | Focus area | Impact |
 |---|---|---|---|---|---|

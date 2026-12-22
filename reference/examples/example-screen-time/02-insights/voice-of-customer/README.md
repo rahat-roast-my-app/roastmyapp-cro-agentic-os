@@ -1,6 +1,6 @@
 # Voice of customer
 
-Made up (see `../../README.md`): these reviews were written for this example; no real person wrote them.
+Sample data (see `../../README.md`): these reviews were written for this example; no real person wrote them.
 
 300 one- and two-star and 120 five-star App Store reviews, US, June to December 2026. The language bank: users' own words,
 each with its row. Copy for screens comes from here.

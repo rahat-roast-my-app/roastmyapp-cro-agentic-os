@@ -1,6 +1,6 @@
 # Member survey, December 2026
 
-Made up (see `../../../README.md`). In-app, paying members, 2026-12-05 to 2026-12-12; 412 answers, no personal data kept.
+Sample data (see `../../../README.md`). In-app, paying members, 2026-12-05 to 2026-12-12; 412 answers, no personal data kept.
 
 | # | Question | Top answers |
 |---|---|---|

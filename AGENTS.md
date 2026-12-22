@@ -28,7 +28,7 @@ The inner loop is one test, inside `04-experiments/`: plan, QA, launch, monitor,
 | `04-experiments/` | Build and launch | One folder per test, `RMA-FA2-01-<slug>/`, copied from `_template/` |
 | `05-learnings/` | Compound wins | `experiments.csv` (made by `scripts/index.py`), `learnings.md` |
 
-Outside the stages: `reference/` (method, glossary, benchmarks, checklists, tool setup, a whole made-up app worked
+Outside the stages: `reference/` (method, glossary, benchmarks, checklists, tool setup, a whole example app worked
 through every stage), `data/` (raw exports and screenshots, dated, never edited), `scripts/`.
 
 ## Skills and references

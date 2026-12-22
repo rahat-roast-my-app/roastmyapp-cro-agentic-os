@@ -1,6 +1,6 @@
 # Spec: RMA-FA4-01
 
-Made up (see `../../README.md`).
+Sample data (see `../../README.md`).
 
 | Arm | Weight | What the user sees |
 |---|---|---|

@@ -1,7 +1,7 @@
 # Example: Example Screen Time, one app through all five stages
 
-**Everything here is made up:** the app (Example Screen Time, a screen time control app), its team, the reviews, the dates and
-every number of the app. Only the benchmarks are real, each with its report and page (`reference/benchmarks.md` where
+**An anonymous screen time app, with sample data throughout.** The team, the reviews, the dates and every number of the app
+were written for this example and come from no real company. Only the benchmarks are real, each with its report and page (`reference/benchmarks.md` where
 the repo has it). It shows the level of detail each file needs, not a result to quote. Copy the shape, never the numbers.
 
 **The app.** Example Screen Time helps people cut their phone time by blocking the apps they pick. Free: one blocking
@@ -21,6 +21,6 @@ and ends on the paywall. It is listed under Health & Fitness. iOS first; Android
 | `03-roadmap/` | `opportunity-tree.md`, `roadmap.csv`, `scenarios.md` | the ranked tests and why |
 | `04-experiments/` | `RMA-FA2-01-paywall-headline-by-habit/` (a win), `RMA-FA4-01-annual-plan-first/` (a loss) | two tests, every file |
 | `05-learnings/` | `learnings.md`, `experiments.csv` | what the tests taught; the CSV is built by `scripts/index.py` |
-| `data/` | two made-up exports | practice data: run a readout on them before your first real test |
+| `data/` | two sample exports | practice data: run a readout on them before your first real test |
 
 To rebuild this example's CSV: `python3 scripts/index.py reference/examples/example-screen-time`.

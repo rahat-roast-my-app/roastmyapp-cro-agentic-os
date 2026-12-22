@@ -18,7 +18,7 @@ learning: Annual first raised the annual share but cost more trials than it move
 
 # Readout: Annual plan first (RMA-FA4-01)
 
-Made-up numbers throughout (see `../../README.md`). The daily numbers are in `../../data/rma-fa4-01-daily.csv`.
+Sample numbers throughout (see `../../README.md`). The daily numbers are in `../../data/rma-fa4-01-daily.csv`.
 
 ## What we tested and why
 Annual pre-selected and priced per month, as both competitors do, to move plan mix toward annual (`experiment.md`).

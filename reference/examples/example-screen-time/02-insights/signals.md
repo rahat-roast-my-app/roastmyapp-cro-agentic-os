@@ -1,6 +1,6 @@
 # Signals
 
-Made up (see `../README.md`). Numbered SIG-01 upward, never renumbered.
+Sample data (see `../README.md`). Numbered SIG-01 upward, never renumbered.
 
 | ID | Signal | Strength | Source | Lens | Feeds |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Spec: RMA-FA2-01
 
-Made up (see `../../README.md`).
+Sample data (see `../../README.md`).
 
 ## Arms
 | Arm | Weight | What the user sees (J-numbers from `prototype/`) |

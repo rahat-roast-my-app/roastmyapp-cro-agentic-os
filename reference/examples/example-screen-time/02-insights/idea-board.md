@@ -1,6 +1,6 @@
 # Idea board
 
-Made up (see `../README.md`). Newest first.
+Sample data (see `../README.md`). Newest first.
 
 ---
 
