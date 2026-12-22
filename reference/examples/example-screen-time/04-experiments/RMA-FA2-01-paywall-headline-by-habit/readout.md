@@ -18,7 +18,7 @@ learning: Naming the habit the user wants to break on the paywall lifts trial st
 
 # Readout: Paywall headline by habit (RMA-FA2-01)
 
-Made-up numbers throughout (see `../../README.md`). The daily numbers are in `../../data/rma-fa2-01-daily.csv`.
+Sample numbers throughout (see `../../README.md`). The daily numbers are in `../../data/rma-fa2-01-daily.csv`.
 
 ## What we tested and why
 Users say what pulls them back to their phone in onboarding, then saw one headline for everyone. B named that habit on the

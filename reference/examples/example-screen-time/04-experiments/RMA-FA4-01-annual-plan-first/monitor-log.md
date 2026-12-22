@@ -1,6 +1,6 @@
 # Monitor log: RMA-FA4-01
 
-Made up (see `../../README.md`).
+Sample data (see `../../README.md`).
 
 | Date | Split (control / b) | Event volumes | Guardrails | Outside events (contamination) | Action |
 |---|---|---|---|---|---|

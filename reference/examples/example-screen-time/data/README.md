@@ -1,6 +1,6 @@
 # Practice data
 
-Made up (see `../README.md`). Small exports in the shape a paywall tool gives, to try a readout before a real test.
+Sample data (see `../README.md`). Small exports in the shape a paywall tool gives, to try a readout before a real test.
 The totals match the two readouts exactly.
 
 | File | What | Columns |

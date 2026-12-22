@@ -1,6 +1,6 @@
 # The eight costly mistakes: seen or not seen
 
-Made up (see `../README.md`). December 2026.
+Sample data (see `../README.md`). December 2026.
 
 | # | Mistake | Seen? | Evidence |
 |---|---|---|---|

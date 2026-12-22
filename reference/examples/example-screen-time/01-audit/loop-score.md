@@ -1,6 +1,6 @@
 # Loop score: how the team runs tests today
 
-Made up (see `../README.md`). Asked at kickoff, 2026-12-02; the team scored itself.
+Sample data (see `../README.md`). Asked at kickoff, 2026-12-02; the team scored itself.
 
 | Stage | The question | Score 1-5 | One line on why |
 |---|---|---|---|

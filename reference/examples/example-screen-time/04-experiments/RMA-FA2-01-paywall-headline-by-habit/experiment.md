@@ -1,6 +1,6 @@
 # Experiment: Paywall headline by habit (RMA-FA2-01)
 
-**App:** Example Screen Time (made up) · **Focus area:** 2, Onboarding funnel · **Date:** 2027-01-04
+**App:** Example Screen Time (anonymous, sample data) · **Focus area:** 2, Onboarding funnel · **Date:** 2027-01-04
 **Owner:** Sam (growth PM) · **Target sprint:** January 2027, sprint 1 · **Bet:** run
 **Idea source:** user research
 **Roadmap row:** RMA-FA2-01 in `03-roadmap/roadmap.csv` · **Opportunity:** "Too easy to skip"

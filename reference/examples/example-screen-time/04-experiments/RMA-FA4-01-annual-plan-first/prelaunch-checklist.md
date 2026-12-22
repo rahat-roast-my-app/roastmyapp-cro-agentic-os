@@ -1,6 +1,6 @@
 # Pre-launch checklist: RMA-FA4-01
 
-Made up (see `../../README.md`).
+Sample data (see `../../README.md`).
 
 - [x] The design still answers the hypothesis
 - [x] Per-month price correct in the US storefront, rounding checked

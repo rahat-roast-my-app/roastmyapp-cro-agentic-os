@@ -1,6 +1,6 @@
 # Pre-launch checklist: RMA-FA2-01
 
-Made up (see `../../README.md`).
+Sample data (see `../../README.md`).
 
 ## The design
 - [x] The design, after every review, still answers the hypothesis (brand change checked, `experiment.md`)

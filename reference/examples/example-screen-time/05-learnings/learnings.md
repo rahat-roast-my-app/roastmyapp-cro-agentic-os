@@ -1,6 +1,6 @@
 # Learnings
 
-Made up (see `../README.md`). One plain line per finished test, newest first. Agents read this before proposing anything.
+Sample data (see `../README.md`). One plain line per finished test, newest first. Agents read this before proposing anything.
 
 ## Tests run here
 

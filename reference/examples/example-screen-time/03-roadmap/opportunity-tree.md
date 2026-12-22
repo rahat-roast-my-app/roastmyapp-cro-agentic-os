@@ -1,6 +1,6 @@
 # Opportunity tree: winter 2027
 
-Made up (see `../README.md`).
+Sample data (see `../README.md`).
 
 ## The tree
 

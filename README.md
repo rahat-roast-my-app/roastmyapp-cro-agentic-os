@@ -26,47 +26,48 @@ You feed it your app, your numbers & what your users say. Your agent works throu
 loop reviews its work & makes the final call.
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#151b23', 'mainBkg': '#151b23', 'nodeBorder': '#656c76', 'primaryBorderColor': '#656c76', 'primaryTextColor': '#f0f6fc', 'nodeTextColor': '#f0f6fc', 'textColor': '#f0f6fc', 'titleColor': '#f0f6fc', 'lineColor': '#9198a1', 'clusterBkg': '#0d1117', 'clusterBorder': '#656c76', 'edgeLabelBackground': '#151b23', 'tertiaryTextColor': '#f0f6fc'}}}%%
+%%{init: {'theme': 'base', 'look': 'classic', 'flowchart': {'wrappingWidth': 160, 'minNodeWidth': 160, 'nodeSpacing': 30, 'rankSpacing': 40, 'padding': 8}, 'themeVariables': {'primaryColor': '#151b23', 'mainBkg': '#151b23', 'nodeBorder': '#656c76', 'primaryBorderColor': '#656c76', 'primaryTextColor': '#f0f6fc', 'nodeTextColor': '#f0f6fc', 'textColor': '#f0f6fc', 'titleColor': '#f0f6fc', 'lineColor': '#9198a1', 'clusterBkg': '#0d1117', 'clusterBorder': '#656c76', 'edgeLabelBackground': '#151b23', 'tertiaryTextColor': '#f0f6fc'}}}%%
 flowchart TD
     subgraph feed["You feed it"]
-        direction TB
+        direction LR
         app["<b>Your app</b><br>screens, store page,<br>design files"]
         voice["<b>Customer voice</b><br>reviews, tickets,<br>surveys, interviews"]
-        revenue["<b>Revenue</b><br>Superwall, RevenueCat,<br>Adapty"]
+        revenue["<b>Revenue</b><br>Superwall, Adapty,<br>RevenueCat"]
         behavior["<b>Behavior</b><br>PostHog, Mixpanel,<br>Amplitude"]
         rivals["<b>Competitors</b><br>their onboarding,<br>paywalls, reviews"]
         past["<b>Past tests</b><br>what you ran,<br>what happened"]
-        app ~~~ behavior
-        voice ~~~ rivals
-        revenue ~~~ past
+        app ~~~ voice ~~~ revenue
+        behavior ~~~ rivals ~~~ past
     end
     subgraph agent["Your AI agent runs 5 stages"]
         direction LR
-        s1["1. Audit"] --> s2["2. Mine<br>insights"] --> s3["3. Rank"] --> s4["4. Build<br>& launch"] --> s5["5. Compound<br>wins"]
+        s1["<b>1. Audit</b><br>where you<br>lose money"] --> s2["<b>2. Mine insights</b><br>what users<br>say & do"] --> s3["<b>3. Rank</b><br>what to<br>test first"] --> s4["<b>4. Build & launch</b><br>one folder<br>per test"] --> s5["<b>5. Compound wins</b><br>every result<br>written down"]
     end
     subgraph human["Human in the loop makes the final call"]
         direction LR
-        h1["<b>What to test</b><br>reviews the plan<br>& the roadmap"] --> h2["<b>What goes live</b><br>& how it's<br>deployed"] --> h3["<b>Which variant wins</b><br>win, loss or<br>inconclusive"] --> h4["<b>What happens next</b><br>ship it, stop it<br>or test again"]
+        h1["<b>What to test</b><br>reviews the plan<br>& the roadmap"] --> h2["<b>What goes live</b><br>who sees it &<br>how it's deployed"] --> h3["<b>What wins</b><br>win, loss or<br>inconclusive"] --> h4["<b>What happens next</b><br>ship it, stop it<br>or test again"]
     end
     subgraph get["You get"]
-        direction TB
-        findings["Findings ranked<br>by revenue impact"]
-        signals["Customer voice<br>& signals"]
-        roadmap["A RICE-scored<br>roadmap"]
-        plans["Test plans,<br>specs & QA"]
-        readouts["Readouts &<br>a test database"]
+        direction LR
+        g1["<b>Findings</b><br>ranked by<br>revenue impact"]
+        g2["<b>Signals</b><br>what users say,<br>numbered"]
+        g3["<b>Roadmap</b><br>RICE-scored,<br>in order"]
+        g4["<b>Test plans</b><br>specs & QA<br>for every test"]
+        g5["<b>Readouts</b><br>& a database<br>of every test"]
+        g1 ~~~ g2 ~~~ g3 ~~~ g4 ~~~ g5
     end
     feed --> agent
     agent -- "drafts & recommends" --> human
-    human -- "approves, changes<br>or rejects" --> get
+    human -- "approves or rejects" --> get
     classDef human fill:#f0f6fc,stroke:#f0f6fc,color:#0d1117
     class h1,h2,h3,h4 human
 ```
 
 ## Why use it
 
-It covers your onboarding, paywall & product, in [11 focus areas](reference/checklists/11-focus-areas.md) from the App Store
-page to the cancellation flow.
+It covers the whole journey, in [11 focus areas](reference/checklists/11-focus-areas.md):
+
+**Install → Onboarding → Paywall → Core product experience → Subscription cancellation**
 
 - **Know if your numbers are good.** Compare your onboarding completion, trial starts & trial to paid with medians by category, region & price from 5 industry reports. Every benchmark names its report & page.
 - **Stop re-running tests that already lost.** Every onboarding, paywall & product test goes into one CSV with a one-line learning, losses too. Your agent reads it before it proposes the next test.
@@ -109,7 +110,7 @@ the template with a decision rule. Don't build anything until I say yes.
 After the test runs, ask "Read out `<ID>` with experiment-readout", then run `python3 scripts/index.py`.
 
 > [!TIP]
-> Want to see it done first? [`example-screen-time`](reference/examples/example-screen-time/) is a made-up screen time control
+> Want to see it done first? [`example-screen-time`](reference/examples/example-screen-time/) is an anonymous screen time
 > app taken through all 5 stages, with a winning test, a losing one & practice data.
 
 ## Connect your tools
@@ -141,18 +142,18 @@ There are 2 loops. The outer one runs once per sprint. The inner one runs once p
 are where a human in the loop decides.
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#151b23', 'mainBkg': '#151b23', 'nodeBorder': '#656c76', 'primaryBorderColor': '#656c76', 'primaryTextColor': '#f0f6fc', 'nodeTextColor': '#f0f6fc', 'textColor': '#f0f6fc', 'titleColor': '#f0f6fc', 'lineColor': '#9198a1', 'clusterBkg': '#0d1117', 'clusterBorder': '#656c76', 'edgeLabelBackground': '#151b23', 'tertiaryTextColor': '#f0f6fc'}}}%%
+%%{init: {'theme': 'base', 'look': 'classic', 'flowchart': {'wrappingWidth': 160, 'minNodeWidth': 160, 'nodeSpacing': 30, 'rankSpacing': 40, 'padding': 8}, 'themeVariables': {'primaryColor': '#151b23', 'mainBkg': '#151b23', 'nodeBorder': '#656c76', 'primaryBorderColor': '#656c76', 'primaryTextColor': '#f0f6fc', 'nodeTextColor': '#f0f6fc', 'textColor': '#f0f6fc', 'titleColor': '#f0f6fc', 'lineColor': '#9198a1', 'clusterBkg': '#0d1117', 'clusterBorder': '#656c76', 'edgeLabelBackground': '#151b23', 'tertiaryTextColor': '#f0f6fc'}}}%%
 flowchart TD
-    audit["<b>1. Audit</b><br>where you lose money"]
-    insights["<b>2. Mine insights</b><br>what users say & do"]
+    audit["<b>1. Audit</b><br>where you<br>lose money"]
+    insights["<b>2. Mine insights</b><br>what users<br>say & do"]
     rank["<b>3. Rank</b><br>the agent scores<br>what to test"]
-    pick{{"<b>Human in the loop</b><br>picks what to test"}}
+    pick["<b>Human in the loop</b><br>picks what<br>to test next"]
     subgraph build["4. Build & launch, once per test"]
         direction LR
-        plan["<b>Plan & QA</b><br>win rule first,<br>every variant checked"] --> live{{"<b>Human in the loop</b><br>approves the launch<br>& how it's deployed"}} --> watch["<b>Monitor & read</b><br>no early reads,<br>whole funnel"] --> winner{{"<b>Human in the loop</b><br>calls the winner<br>& what ships"}}
+        plan["<b>Plan & QA</b><br>win rule first,<br>variants checked"] --> live["<b>Human in the loop</b><br>approves the launch<br>& how it's deployed"] --> watch["<b>Monitor & read</b><br>no early reads,<br>whole funnel"] --> winner["<b>Human in the loop</b><br>calls the winner<br>& what ships"]
     end
-    wins["<b>5. Compound wins</b><br>every result written down, win or loss"]
-    again(["Next sprint, back to 1. Audit"])
+    wins["<b>5. Compound wins</b><br>every result written<br>down, win or loss"]
+    again["<b>Next sprint</b><br>back to<br>1. Audit"]
     audit --> insights --> rank --> pick --> build --> wins -.-> again
     classDef human fill:#f0f6fc,stroke:#f0f6fc,color:#0d1117
     class pick,live,winner human
@@ -161,16 +162,19 @@ flowchart TD
 ### One test after another
 
 Every result changes what you test next, the losses too. This is the [example app](reference/examples/example-screen-time/)
-in the repo, a screen time control app. The app & its numbers are made up, and trial starts are counted per paywall view.
+in the repo, an anonymous screen time app. The numbers are sample data, and trials are counted per paywall view.
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#151b23', 'mainBkg': '#151b23', 'nodeBorder': '#656c76', 'primaryBorderColor': '#656c76', 'primaryTextColor': '#f0f6fc', 'nodeTextColor': '#f0f6fc', 'textColor': '#f0f6fc', 'titleColor': '#f0f6fc', 'lineColor': '#9198a1', 'clusterBkg': '#0d1117', 'clusterBorder': '#656c76', 'edgeLabelBackground': '#151b23', 'tertiaryTextColor': '#f0f6fc'}}}%%
+%%{init: {'theme': 'base', 'look': 'classic', 'flowchart': {'wrappingWidth': 160, 'minNodeWidth': 160, 'nodeSpacing': 30, 'rankSpacing': 40, 'padding': 8}, 'themeVariables': {'primaryColor': '#151b23', 'mainBkg': '#151b23', 'nodeBorder': '#656c76', 'primaryBorderColor': '#656c76', 'primaryTextColor': '#f0f6fc', 'nodeTextColor': '#f0f6fc', 'textColor': '#f0f6fc', 'titleColor': '#f0f6fc', 'lineColor': '#9198a1', 'clusterBkg': '#0d1117', 'clusterBorder': '#656c76', 'edgeLabelBackground': '#151b23', 'tertiaryTextColor': '#f0f6fc'}}}%%
 flowchart TD
-    t1["<b>Test 1</b><br>Paywall names the habit<br>you want to break<br>Trial starts 6.00% → 6.90%<br>Win"]
-    t2["<b>Test 2</b><br>Annual plan first<br>Trial starts 6.90% → 6.21%<br>Loss"]
-    t3["<b>Test 3</b><br>Paywall on the second<br>blocking schedule<br>Next on the roadmap"]
-    t1 -- "The doubt was<br>'will it stop me',<br>not the price.<br><b>Human's call:</b> ship it<br>as the new control." --> t2
-    t2 -- "What competitors do<br>is not proof.<br><b>Human's call:</b> keep the<br>monthly plan first." --> t3
+    t1["<b>Test 1: Win</b><br>Paywall names the<br>habit to break<br>Trials 6.00% → 6.90%"]
+    c1["<b>Human in the loop</b><br>Ships it. The doubt<br>was 'will it stop me',<br>not the price"]
+    t2["<b>Test 2: Loss</b><br>Annual plan<br>shown first<br>Trials 6.90% → 6.21%"]
+    c2["<b>Human in the loop</b><br>Keeps monthly first.<br>What competitors do<br>is not proof"]
+    t3["<b>Test 3: Next</b><br>Paywall on the<br>second blocking<br>schedule"]
+    t1 --> c1 --> t2 --> c2 --> t3
+    classDef human fill:#f0f6fc,stroke:#f0f6fc,color:#0d1117
+    class c1,c2 human
 ```
 
 Why we work this way: [how AI agents & humans will work on app growth in 2027](https://www.roastmyapp.co/mobile-app-cro-growth-consulting-services).

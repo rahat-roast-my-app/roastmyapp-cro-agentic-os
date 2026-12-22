@@ -1,6 +1,6 @@
 # Studies
 
-Made up (see `../../README.md`). One folder per study.
+Sample data (see `../../README.md`). One folder per study.
 
 | Folder | What | Answers |
 |---|---|---|

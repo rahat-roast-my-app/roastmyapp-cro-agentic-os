@@ -1,6 +1,6 @@
 # Experiment: Annual plan first (RMA-FA4-01)
 
-**App:** Example Screen Time (made up) · **Focus area:** 4, Pricing & offerings · **Date:** 2027-02-10
+**App:** Example Screen Time (anonymous, sample data) · **Focus area:** 4, Pricing & offerings · **Date:** 2027-02-10
 **Owner:** Sam (growth PM) · **Target sprint:** February 2027, sprint 2 · **Bet:** run
 **Idea source:** competitor research
 **Roadmap row:** RMA-FA4-01 in `03-roadmap/roadmap.csv` · **Opportunity:** annual is a second tap

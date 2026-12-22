@@ -1,6 +1,6 @@
 # Benchmarks
 
-The app's numbers are made up (see `../README.md`). The benchmarks are real: report and page from
+The app's numbers are sample data (see `../README.md`). The benchmarks are real: report and page from
 `reference/benchmarks.md`. Never mix two reports in one formula: each counts conversion its own way.
 
 | Metric | Example Screen Time | Benchmark | Report, page |

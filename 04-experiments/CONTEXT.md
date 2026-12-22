@@ -22,7 +22,7 @@ The files, in the order they are written:
 | `monitor-log.md` | Launch day onwards | Split, event volumes, guardrail alerts, contamination, dated |
 | `readout.md` | At the planned date | The header the database reads, the full-funnel read, the outcome, the post |
 
-A filled example of every file: `reference/examples/example-screen-time/04-experiments/` (a made-up app; one win, one loss).
+A filled example of every file: `reference/examples/example-screen-time/04-experiments/` (an anonymous screen time app; one win, one loss).
 
 Never read the direction before the planned date. Stop early only when a guardrail crosses its stop line or a health
 check fails, and write why in `monitor-log.md`.

@@ -5,7 +5,7 @@ files) and access to your paywall tool and analytics.
 
 1. **Make your copy.** Click **Use this template** on GitHub, clone it, open it in your agent.
 2. **Connect your tools, read-only.** Follow `reference/setup/` for Superwall, RevenueCat, Adapty and your analytics.
-3. **See it done once.** Skim `reference/examples/example-screen-time/`: a made-up screen time control app taken through all five stages.
+3. **See it done once.** Skim `reference/examples/example-screen-time/`: an anonymous screen time app taken through all five stages.
 
 Then paste these three prompts, one at a time. Your agent asks before it builds anything.
 

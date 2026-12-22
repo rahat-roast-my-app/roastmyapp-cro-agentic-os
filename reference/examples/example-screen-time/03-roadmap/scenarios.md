@@ -1,6 +1,6 @@
 # Scenarios
 
-Made up (see `../README.md`). For each top row: what the change does to the whole funnel, before the test starts.
+Sample data (see `../README.md`). For each top row: what the change does to the whole funnel, before the test starts.
 
 ## RMA-FA2-01: Paywall headline by habit
 

@@ -1,6 +1,6 @@
 # Competitors
 
-Made up (see `../../README.md`): "Competitor A" and "Competitor B" stand in for two rival apps. Screens were read on
+Sample data (see `../../README.md`): "Competitor A" and "Competitor B" stand in for two rival apps. Screens were read on
 2026-12-08.
 
 | | Competitor A | Competitor B | What Example Screen Time can learn |
