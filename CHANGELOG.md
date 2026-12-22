@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.0 (December 2026)
+
+- `README.md` shows how it works: what you feed it, what you get, the two loops and one test after another, as Mermaid
+  diagrams GitHub draws itself.
+- The three quick start prompts, ready to copy, and a table for connecting Superwall, RevenueCat, Adapty, PostHog,
+  Mixpanel and Amplitude with a first question for each.
+- The README says which skills are not in this repo.
+
 ## v1.1.0 (December 2026)
 
 - 7 skills in `.claude/skills/`: test-design-calculator, variant-qa, experiment-readout, experiment-loop,
