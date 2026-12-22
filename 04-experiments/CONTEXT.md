@@ -9,7 +9,7 @@ Inside each folder, one test runs its own loop: plan, QA, launch, monitor, read,
 | **Out** | The test folder: `experiment.md`, `spec.md`, `variants/`, `prelaunch-checklist.md`, `monitor-log.md`, `readout.md` |
 | **Check** | `experiment.md` complete before any build; `prelaunch-checklist.md` all ticked before launch; `monitor-log.md` has the launch-day health check; `readout.md` header filled before the test counts as Done; where `reference/benchmarks.md` exists, the readout puts the primary metric next to its benchmark |
 | **Skill** | Plan: `test-design-calculator`. QA: `variant-qa`. Launch and monitor: `experiment-launch`. Numbers: `experiment-data-pull`. Read: `experiment-readout`. The loop and its documents: `experiment-loop` |
-| **Gate** | **Going live:** <App>'s written yes, recorded in `experiment.md`. **The outcome:** called by a person in `readout.md`; the agent drafts. |
+| **Gate** | **Going live:** <App>'s written yes, with who sees it and how it is deployed, recorded in `experiment.md`. **The outcome** and what ships: called by a person in `readout.md`; the agent drafts. |
 
 The files, in the order they are written:
 
@@ -22,7 +22,7 @@ The files, in the order they are written:
 | `monitor-log.md` | Launch day onwards | Split, event volumes, guardrail alerts, contamination, dated |
 | `readout.md` | At the planned date | The header the database reads, the full-funnel read, the outcome, the post |
 
-A filled example of every file: `reference/examples/example-campsites/04-experiments/` (a made-up app; one win, one loss).
+A filled example of every file: `reference/examples/example-screen-time/04-experiments/` (a made-up app; one win, one loss).
 
 Never read the direction before the planned date. Stop early only when a guardrail crosses its stop line or a health
 check fails, and write why in `monitor-log.md`.

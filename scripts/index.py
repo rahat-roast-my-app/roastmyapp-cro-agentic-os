@@ -2,7 +2,7 @@
 """Builds 05-learnings/experiments.csv from the header of every 04-experiments/*/readout.md.
 
 Run it after each readout: python3 scripts/index.py. Plain Python, no dependencies.
-Another folder with the same stages (the worked example): python3 scripts/index.py reference/examples/example-campsites
+Another folder with the same stages (the worked example): python3 scripts/index.py reference/examples/example-screen-time
 Rows already in the CSV with no readout folder (the team's tests from before) are kept.
 Exit 1 if a header field is missing or a value is outside its list.
 """

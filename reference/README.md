@@ -8,4 +8,4 @@ Read by every stage.
 | `glossary.md` | The words this repo uses, each in one line |
 | `design-system/` | <App>'s design tokens and components, measured from the app (`DESIGN.md` at the root is the summary) |
 | `setup/` | How to connect Superwall, RevenueCat, Adapty and your analytics, read-only first |
-| `examples/example-campsites/` | One made-up app (RV & camping) through all five stages, two tests, practice data: the level of detail to copy |
+| `examples/example-screen-time/` | One made-up app (screen time control) through all five stages, two tests, practice data: the level of detail to copy |

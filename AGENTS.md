@@ -40,15 +40,17 @@ through every stage), `data/` (raw exports and screenshots, dated, never edited)
   for its category and region from `reference/benchmarks.md`, with the report and page. Never mix two reports in one
   formula.
 - **Checklists:** `reference/checklists/` (onboarding pillars, paywall mistakes, the 11 focus areas, launch and readout).
-- **Before your first real test:** read `reference/examples/example-campsites/`, the level of detail every file needs.
+- **Before your first real test:** read `reference/examples/example-screen-time/`, the level of detail every file needs.
 
-## Where a person says yes
+## Human in the loop: where a person decides
 
-An agent drafts; a person decides. Four gates, never skipped:
+An agent drafts and recommends; a person makes the final call. Four gates, never skipped:
 
 1. **The plan:** before building anything, the plan is agreed (step 4 above).
-2. **Going live:** a test starts only after the written yes, recorded in its `experiment.md`.
-3. **The outcome:** win, loss, inconclusive or contaminated is called by a person; the agent drafts `readout.md`.
+2. **Going live:** a test starts only after the written yes, recorded in its `experiment.md`, with who sees it and how
+   it is deployed.
+3. **The outcome:** win, loss, inconclusive or contaminated is called by a person, and so is what happens next: ship, stop
+   or test again. The agent drafts `readout.md`.
 4. **The roadmap order:** agents add rows and scores to `03-roadmap/roadmap.csv`; only a person changes the order.
 
 ## Who writes what
