@@ -28,8 +28,19 @@ The inner loop is one test, inside `04-experiments/`: plan, QA, launch, monitor,
 | `04-experiments/` | Build and launch | One folder per test, `RMA-FA2-01-<slug>/`, copied from `_template/` |
 | `05-learnings/` | Compound wins | `experiments.csv` (made by `scripts/index.py`), `learnings.md` |
 
-Outside the stages: `reference/` (method, glossary, a filled example test), `data/` (raw exports and screenshots,
-dated, never edited), `scripts/`.
+Outside the stages: `reference/` (method, glossary, benchmarks, checklists, tool setup, a whole made-up app worked
+through every stage), `data/` (raw exports and screenshots, dated, never edited), `scripts/`.
+
+## Skills and references
+
+- **Skills** live in `.claude/skills/` (Claude Code loads them; other agents: read the skill's `SKILL.md` when a
+  `CONTEXT.md` names it). `.claude/skills/README.md` lists them. A `CONTEXT.md` that names a skill not in that folder:
+  follow its In, Out and Check lines by hand.
+- **Benchmarks:** at the audit (`01-audit/benchmarks.md`) and at every readout, put <App>'s number next to the median
+  for its category and region from `reference/benchmarks.md`, with the report and page. Never mix two reports in one
+  formula.
+- **Checklists:** `reference/checklists/` (onboarding pillars, paywall mistakes, the 11 focus areas, launch and readout).
+- **Before your first real test:** read `reference/examples/example-campsites/`, the level of detail every file needs.
 
 ## Where a person says yes
 
